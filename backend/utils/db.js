@@ -1,6 +1,10 @@
 import { Client } from 'pg'
 import { getDBParams } from './ssm.js'
 
+/**
+ * 
+ * @returns {Promise<Client>}
+ */
 export async function connectDB() {
   const { dbname, username, password, endpoint } = await getDBParams()
   const client = new Client({
